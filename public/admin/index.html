@@ -51,11 +51,12 @@
     <!-- (선택) Netlify Identity 위젯 -->
     <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
-    <!-- ✅ Decap CMS v3 core -->
-    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
-
-    <!-- ✅ Netlify(= git-gateway) 백엔드 플러그인 -->
-    <script src="https://unpkg.com/decap-cms-backend-netlify@^3.0.0/dist/standalone.js"></script>
+    <!-- Git Gateway 백엔드는 Decap CMS에 포함되어 있음 -->
+    <script
+      src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"
+      integrity="sha384-Vu0vdYOBhK+2KywHCtNZ9sCqpzkwx358AT6pCSg8om/clLoDzpWYF41jrtEk/WMM"
+      crossorigin="anonymous"
+    ></script>
 
     <!-- 자동 초기화가 기본값이라 따로 CMS.init()는 보통 필요 없음 -->
 
