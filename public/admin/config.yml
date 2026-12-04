@@ -45,11 +45,6 @@ collections:
           - "정보공개"
         default: "공지"
 
-      - label: "본문"
-        name: "body"
-        widget: "markdown"
-        required: false
-
       - label: "대표 이미지"
         name: "thumbnail"
         widget: "image"
@@ -99,6 +94,11 @@ collections:
             required: false
             hint: "비워 두면 업로드한 파일명이 표시됩니다."
 
+      - label: "본문"
+        name: "body"
+        widget: "markdown"
+        required: false
+
   - name: "resources"
     label: "자료실"
     folder: "src/content/resources"
@@ -134,11 +134,6 @@ collections:
         default: "기타"
         allow_add: true
 
-      - label: "자료 설명"
-        name: "body"
-        widget: "markdown"
-        required: false
-
       - label: "첨부 파일"
         label_singular: "파일"
         name: "attachments"
@@ -163,6 +158,11 @@ collections:
             widget: "string"
             required: false
             hint: "비워 두면 업로드한 파일명이 표시됩니다."
+
+      - label: "자료 설명"
+        name: "body"
+        widget: "markdown"
+        required: false
 
   - name: "stories"
     label: "복지디자인 이야기"
@@ -216,11 +216,6 @@ collections:
         default: "기타"
         allow_add: true
 
-      - label: "본문"
-        name: "body"
-        widget: "markdown"
-        required: false
-
       - label: "대표 이미지"
         name: "thumbnail"
         widget: "image"
@@ -245,6 +240,11 @@ collections:
             widget: "string"
             required: false
 
+      - label: "본문"
+        name: "body"
+        widget: "markdown"
+        required: false
+
   - name: "popup"
     label: "메인 팝업"
     folder: "src/content/popup"
@@ -262,6 +262,24 @@ collections:
         name: "enabled"
         widget: "boolean"
         default: true
+
+      - label: "첫 번째 이미지"
+        name: "image"
+        widget: "image"
+        required: false
+
+      - label: "추가 이미지"
+        label_singular: "이미지"
+        name: "images"
+        widget: "list"
+        required: false
+        collapsed: true
+        summary: "{{fields.image}}"
+        fields:
+          - label: "이미지"
+            name: "image"
+            widget: "image"
+            choose_url: true
 
       - label: "자세히 보기 링크"
         name: "buttonLink"
@@ -324,24 +342,6 @@ collections:
         name: "body"
         widget: "markdown"
         required: false
-
-      - label: "첫 번째 이미지"
-        name: "image"
-        widget: "image"
-        required: false
-
-      - label: "추가 이미지"
-        label_singular: "이미지"
-        name: "images"
-        widget: "list"
-        required: false
-        collapsed: true
-        summary: "{{fields.image}}"
-        fields:
-          - label: "이미지"
-            name: "image"
-            widget: "image"
-            choose_url: true
 
   - name: "faq"
     label: "FAQ"
